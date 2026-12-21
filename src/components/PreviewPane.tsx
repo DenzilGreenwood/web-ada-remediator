@@ -179,7 +179,7 @@ export function PreviewPane({ page }: PreviewPaneProps) {
         {(viewMode === 'split' || viewMode === 'before') && (
           <div className="preview-frame-wrap">
             <div className="preview-frame-label">
-              <span>Original Course Page</span>
+              <span>Original Web Page</span>
               <span className="badge badge-neutral">
                 Score: {page.originalAudit.score}% ({page.originalAudit.counts.total} issues)
               </span>
@@ -197,7 +197,7 @@ export function PreviewPane({ page }: PreviewPaneProps) {
         {(viewMode === 'split' || viewMode === 'after') && (
           <div className="preview-frame-wrap">
             <div className="preview-frame-label">
-              <span>ADA Remediated Course Page</span>
+              <span>ADA Remediated Web Page</span>
               <span className="badge badge-success">
                 Score: {page.remediatedAudit.score}% ({page.remediatedAudit.counts.total} remaining)
               </span>

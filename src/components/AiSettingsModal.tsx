@@ -68,8 +68,8 @@ export function AiSettingsModal({ config, onSave, onClose }: AiSettingsModalProp
         <form onSubmit={handleSubmit}>
           <div className="modal-body">
             <p className="field-hint" style={{ margin: 0 }}>
-              AccessEd’s core WCAG 2.1 AA remediation engine works <strong>100% offline</strong>.
-              Enable optional AI to generate subject-aware image alt text, rewrite vague links,
+              AccessWeb’s core WCAG 2.1 AA remediation engine works <strong>100% offline</strong>.
+              Enable optional AI to generate context-aware image alt text, rewrite vague links,
               auto-caption videos, and create plain-language summaries. Keys stay strictly in your
               browser’s local storage.
             </p>
@@ -190,7 +190,7 @@ export function AiSettingsModal({ config, onSave, onClose }: AiSettingsModalProp
                     onChange={(e) => setModel(e.target.value)}
                   />
                   <span className="field-hint">
-                    Estimated cost: {estimateAiCostLabel(24, provider)} (typical full course).
+                    Estimated cost: {estimateAiCostLabel(24, provider)} (typical multi-page site).
                   </span>
                 </div>
 
@@ -228,15 +228,15 @@ export function AiSettingsModal({ config, onSave, onClose }: AiSettingsModalProp
                     <AlertTriangle size={14} aria-hidden="true" />
                     Data Privacy &amp; AI Training Disclaimer
                   </div>
-                  When using an external AI API key, course text, images, PDF pages, or media snippets
+                  When using an external AI API key, web page text, images, PDF pages, or media snippets
                   you choose to enhance are sent directly from your browser to that provider.{' '}
                   <strong>
                     Depending on your API plan (especially free-tier keys), the provider may retain
                     or use submitted data to train or improve its models.
                   </strong>{' '}
-                  Do not submit FERPA-protected student records or sensitive/proprietary materials
-                  unless your institution’s paid API agreement guarantees zero data retention—or
-                  keep AI disabled and use AccessEd’s 100% offline engine.
+                  Do not submit confidential, regulated, or proprietary client materials
+                  unless your paid API agreement guarantees zero data retention—or
+                  keep AI disabled and use AccessWeb’s 100% offline engine.
                 </div>
               </>
             )}

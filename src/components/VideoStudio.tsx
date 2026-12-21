@@ -276,12 +276,12 @@ export function VideoStudio({
             WCAG 1.2.1 • 1.2.2 • 1.2.5 Video Compliance
           </div>
           <h2 id="video-studio-heading" className="hero-title">
-            Make any course video ADA compliant
+            Make any web video ADA compliant
           </h2>
           <p className="hero-desc">
-            Upload a recorded lecture or lab video (<code>.mp4</code>, <code>.webm</code>,{' '}
+            Upload a web, marketing, nonprofit, or training video (<code>.mp4</code>, <code>.webm</code>,{' '}
             <code>.mov</code>). Add or AI-generate synchronized <strong>WebVTT closed captions</strong>{' '}
-            for Deaf/Hard-of-Hearing students, <strong>audio descriptions</strong> for Blind students,
+            for Deaf/Hard-of-Hearing visitors, <strong>audio descriptions</strong> for Blind visitors,
             and a <strong>full searchable transcript</strong>—then export a ready-to-publish ADA video bundle.
           </p>
 
@@ -464,7 +464,7 @@ export function VideoStudio({
               }
             >
               <FileText size={14} aria-hidden="true" />
-              Download HTML Lesson Page
+              Download HTML Video Page
             </button>
             <button
               type="button"
@@ -482,7 +482,7 @@ export function VideoStudio({
         <div className="page-header-bar">
           <div className="page-header-meta" style={{ flex: 1, minWidth: 220 }}>
             <label htmlFor="video-lesson-title" className="sr-only">
-              Video Lesson Title
+              Video Title
             </label>
             <input
               id="video-lesson-title"
@@ -491,7 +491,7 @@ export function VideoStudio({
               style={{ fontWeight: 700, fontSize: '1rem', width: '100%', maxWidth: 460 }}
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              placeholder="Enter descriptive video lesson title..."
+              placeholder="Enter descriptive video title..."
             />
             <p style={{ marginTop: 4 }}>
               {videoFile.name} • {(videoFile.size / (1024 * 1024)).toFixed(2)} MB

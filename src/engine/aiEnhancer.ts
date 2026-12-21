@@ -126,7 +126,7 @@ async function callLlm(config: AiConfig, prompt: string): Promise<string> {
 
 function formatCourseContextLine(ctx?: CourseContext): string {
   if (!ctx || (!ctx.subject.trim() && !ctx.level.trim())) {
-    return 'General school/university course';
+    return 'General public website (business, nonprofit, or developer site)';
   }
   return [ctx.level.trim(), ctx.subject.trim()].filter(Boolean).join(' — ');
 }
@@ -138,14 +138,14 @@ export async function generateAltTextWithAi(
   courseContext?: CourseContext
 ): Promise<string> {
   const prompt = [
-    'Write concise, pedagogically accurate WCAG 2.1 AA alternative text (alt attribute) for an educational course image.',
+    'Write concise, accurate WCAG 2.1 AA alternative text (alt attribute) for a website image.',
     'Rules:',
-    '- Describe WHAT the student needs to learn from the figure/diagram, not generic visual filler.',
+    '- Describe the key information or purpose the visitor needs from the image, not generic visual filler.',
     '- Return ONLY the alt text string (no quotes, no prefix like "Image of" or "Picture of").',
     '- Maximum 125 characters.',
-    `- Course subject & level: ${formatCourseContextLine(courseContext)}`,
+    `- Site context: ${formatCourseContextLine(courseContext)}`,
     `- Image source/filename: ${imgSrc || 'unknown'}`,
-    `- Surrounding lesson context: ${surroundingContext || 'general school course page'}`,
+    `- Surrounding page context: ${surroundingContext || 'general web page'}`,
   ].join('\n');
 
   const result = await callLlm(config, prompt);

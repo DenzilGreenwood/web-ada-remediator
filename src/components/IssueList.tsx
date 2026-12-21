@@ -298,13 +298,13 @@ export function IssueList({
           })}
         </div>
 
-        <div className="filter-pills" role="group" aria-label="Filter fixes by impacted learner group" style={{ alignItems: 'center' }}>
+        <div className="filter-pills" role="group" aria-label="Filter fixes by impacted visitor group" style={{ alignItems: 'center' }}>
           <span style={{ fontSize: '0.78rem', fontWeight: 700, color: 'var(--text-muted)', marginRight: 2 }}>
-            Impacted Learners:
+            Impacted Visitors:
           </span>
           {(
             [
-              { id: 'all', label: 'All Learner Groups' },
+              { id: 'all', label: 'All Visitor Groups' },
               { id: 'blind', label: 'Blind / Screen Reader' },
               { id: 'deaf-hoh', label: 'Deaf / Hard of Hearing' },
               { id: 'low-vision', label: 'Low Vision' },
@@ -367,7 +367,7 @@ export function IssueList({
 
               <p className="issue-desc">{issue.description}</p>
               <p className="issue-impact">
-                <strong>Student impact:</strong> {issue.studentImpact}
+                <strong>Visitor impact:</strong> {issue.studentImpact}
               </p>
 
               <code className="code-snippet">{issue.snippet}</code>

@@ -6,31 +6,31 @@ export function DisclaimerContent() {
       <p style={{ margin: 0 }}>
         <strong>1. Not Legal Advice / No Compliance Guarantee:</strong> Automated remediation
         resolves structural, contrast, semantic, and markup barriers, but{' '}
-        <strong>no automated tool can guarantee full ADA Title II or WCAG 2.1 AA compliance</strong>{' '}
-        on its own. Educators and accessibility staff should review alt-text accuracy, captions,
-        reading order, and complex STEM content before certifying compliance. AccessEd is an
-        authoring aid, not legal advice or formal certification.
+        <strong>no automated tool can guarantee full ADA or WCAG 2.1 AA compliance</strong>{' '}
+        on its own. Web developers, small businesses, nonprofits, agencies, and accessibility
+        reviewers should verify alt-text accuracy, captions, reading order, and interactive
+        components before publishing. AccessWeb is an authoring aid, not legal advice or formal
+        certification.
       </p>
       <p style={{ margin: 0 }}>
-        <strong>2. Data Privacy &amp; Client-Side Processing:</strong> Course files, audits,
-        Office repairs, and IndexedDB workspace saves run <strong>100% locally in your browser</strong>
-        —no course files are uploaded to an AccessEd server. Exceptions: (a) if you enable{' '}
+        <strong>2. Data Privacy &amp; Client-Side Processing:</strong> HTML files, audits,
+        PDF conversions, and IndexedDB workspace saves run <strong>100% locally in your browser</strong>
+        —no site files are uploaded to an AccessWeb server. Exceptions: (a) if you enable{' '}
         <strong>optional BYOK AI</strong>, selected snippets or images are sent directly to your
         chosen provider (Gemini/OpenAI) under their retention and training terms; (b) offline OCR
         (<code>tesseract.js</code>) downloads English traineddata from a public CDN on first run;
-        and (c) Vercel Web Analytics collects anonymous, cookie-less pageview metrics (no course
+        and (c) Vercel Web Analytics collects anonymous, cookie-less pageview metrics (no site
         content or PII).
       </p>
       <p style={{ margin: 0 }}>
         <strong>3. Human Review of Automated &amp; AI Output:</strong> AI-generated alt text, OCR
         transcriptions, LaTeX equations, chart data tables, and WebVTT captions may contain errors
-        and should be verified by the instructor for academic accuracy before publishing.
+        and should be verified by the site owner or developer for accuracy before publishing.
       </p>
       <p style={{ margin: 0 }}>
-        <strong>4. Keep Original Backups:</strong> AccessEd is provided &ldquo;as-is.&rdquo; Always
-        retain a backup copy of your original <code>.imscc</code>, <code>.zip</code>,{' '}
-        <code>.pptx</code>, <code>.docx</code>, or <code>.html</code> file before importing
-        remediated packages into Canvas, Blackboard, Moodle, or D2L.
+        <strong>4. Keep Original Backups:</strong> AccessWeb is provided &ldquo;as-is.&rdquo; Always
+        retain a backup copy of your original <code>.html</code> or <code>.zip</code> files before
+        deploying remediated pages to production hosting or a CMS.
       </p>
     </div>
   );

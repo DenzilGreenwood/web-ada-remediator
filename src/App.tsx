@@ -937,12 +937,12 @@ export default function App() {
 
               <section className="panel" aria-labelledby="context-heading">
                 <div className="panel-header">
-                  <h2 id="context-heading">Course Context (AI Prompts)</h2>
+                  <h2 id="context-heading">Site Context (AI Prompts)</h2>
                 </div>
                 <div className="rule-list">
                   <div className="field-group">
                     <label htmlFor="ctx-subject" style={{ fontSize: '0.78rem' }}>
-                      Subject Area
+                      Industry / Site Topic
                     </label>
                     <input
                       id="ctx-subject"
@@ -959,12 +959,12 @@ export default function App() {
                           },
                         })
                       }
-                      placeholder="e.g., Cellular Biology, World History"
+                      placeholder="e.g., Local Bakery, Nonprofit Clinic, SaaS"
                     />
                   </div>
                   <div className="field-group">
                     <label htmlFor="ctx-level" style={{ fontSize: '0.78rem' }}>
-                      Academic Level
+                      Site Type / Audience
                     </label>
                     <select
                       id="ctx-level"
@@ -980,12 +980,12 @@ export default function App() {
                         })
                       }
                     >
-                      <option value="">General Education</option>
-                      <option value="Elementary (K-5)">Elementary (K–5)</option>
-                      <option value="Middle School (6-8)">Middle School (6–8)</option>
-                      <option value="High School (9-12)">High School (9–12)</option>
-                      <option value="Undergraduate College">Undergraduate College</option>
-                      <option value="Graduate / Professional">Graduate / Professional</option>
+                      <option value="">General Public</option>
+                      <option value="Small Business">Small Business</option>
+                      <option value="Nonprofit / Community">Nonprofit / Community</option>
+                      <option value="Agency / Client Site">Agency / Client Site</option>
+                      <option value="Developer Docs / Portfolio">Developer Docs / Portfolio</option>
+                      <option value="E-Commerce">E-Commerce</option>
                     </select>
                   </div>
                 </div>
@@ -993,7 +993,7 @@ export default function App() {
 
               <section className="panel" aria-labelledby="pages-heading">
                 <div className="panel-header">
-                  <h2 id="pages-heading">Course Pages ({course.pages.length})</h2>
+                  <h2 id="pages-heading">Site Pages ({course.pages.length})</h2>
                 </div>
                 <ul className="page-list">
                   {course.pages.map((p) => {
@@ -1041,7 +1041,7 @@ export default function App() {
                 <div className="rule-list">
                   <div className="field-group">
                     <label htmlFor="course-lang" style={{ fontSize: '0.78rem' }}>
-                      Primary Course Language
+                      Primary Site Language
                     </label>
                     <select
                       id="course-lang"
@@ -1149,17 +1149,17 @@ export default function App() {
                     type="button"
                     className="btn btn-secondary btn-sm"
                     onClick={() => void handleCopyLmsSafeHtml()}
-                    title="Copies clean HTML without <style> blocks for Canvas/Blackboard/Moodle editors"
+                    title="Copies clean HTML body markup without <style> blocks for CMS editors"
                   >
                     {copiedLmsHtml ? (
                       <>
                         <Check size={15} aria-hidden="true" />
-                        Copied LMS HTML!
+                        Copied Body HTML!
                       </>
                     ) : (
                       <>
                         <ClipboardCopy size={15} aria-hidden="true" />
-                        Copy LMS-Safe HTML
+                        Copy Clean Body HTML
                       </>
                     )}
                   </button>
@@ -1588,7 +1588,7 @@ export default function App() {
                   <div>
                     <div className="preview-toolbar">
                       <span className="field-hint">
-                        Ready to paste back into Canvas Rich Content Editor (<code>&lt;/&gt;</code>) or Blackboard Ultra.
+                        Ready to paste into your website CMS, static template, or HTML editor.
                       </span>
                       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                         <button
@@ -1599,12 +1599,12 @@ export default function App() {
                           {copiedLmsHtml ? (
                             <>
                               <Check size={14} aria-hidden="true" />
-                              Copied LMS-Safe HTML!
+                              Copied Clean Body HTML!
                             </>
                           ) : (
                             <>
                               <ClipboardCopy size={14} aria-hidden="true" />
-                              Copy LMS-Safe HTML (Canvas/Blackboard)
+                              Copy Clean Body HTML
                             </>
                           )}
                         </button>
@@ -1665,7 +1665,7 @@ export default function App() {
         }}
       >
         <span>
-          AccessEd runs 100% locally in your browser (unless optional external AI is enabled).
+          AccessWeb runs 100% locally in your browser (unless optional external AI is enabled).
           Automated checks do not constitute legal certification—always verify before publishing.
         </span>
         <button
