@@ -1,18 +1,134 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <title>AccessWeb — ADA &amp; WCAG 2.1 AA Website Remediation Studio</title>
-    <meta
-      name="description"
-      content="Audit, automatically remediate, and export ADA & WCAG 2.1 AA compliant static HTML websites, landing pages, and web media."
-    />
-  </head>
-  <body>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>AccessWeb — ADA &amp; WCAG 2.1 AA Website Remediation Studio</title>
+  <meta name="description"
+    content="Audit, automatically remediate, and export ADA &amp; WCAG 2.1 AA compliant static HTML websites, landing pages, and web media.">
+  <style id="accessed-ada-styles">
+    /* AccessEd ADA / WCAG 2.1 AA Accessibility Enhancements */
+    .skip-link {
+      position: absolute;
+      top: -48px;
+      left: 12px;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      z-index: 10000;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      top: 12px;
+      outline: 3px solid #0284c7;
+      outline-offset: 2px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 3px solid #0284c7;
+      outline-offset: 2px;
+    }
+
+    table caption {
+      text-align: left;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .accessed-transcript {
+      margin: 10px 0 18px;
+      padding: 10px 14px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+    }
+
+    .accessed-transcript summary {
+      font-weight: 600;
+      cursor: pointer;
+      color: #0f172a;
+    }
+
+    .accessed-transcript-body {
+      margin-top: 8px;
+      line-height: 1.6;
+      color: #1e293b;
+    }
+
+    .accessed-data-table {
+      margin: 10px 0 18px;
+      padding: 10px 14px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+    }
+
+    .accessed-data-table summary {
+      font-weight: 600;
+      cursor: pointer;
+      color: #0f172a;
+    }
+
+    .accessed-data-table table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .accessed-data-table th,
+    .accessed-data-table td {
+      border: 1px solid #cbd5e1;
+      padding: 6px 10px;
+      text-align: left;
+    }
+
+    .accessed-data-table th {
+      background: #e2e8f0;
+    }
+
+    .accessed-math {
+      display: inline-block;
+      margin: 0 2px;
+    }
+
+    div.accessed-math {
+      display: block;
+      margin: 12px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body><a href="#main-content" class="skip-link">Skip to main content</a>
+  <main id="main-content">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-  </body>
+
+
+  </main>
+</body>
+
 </html>
