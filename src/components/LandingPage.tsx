@@ -109,11 +109,32 @@ export function LandingPage({
           <Info size={20} style={{ flexShrink: 0, marginTop: 2 }} aria-hidden="true" />
           <div style={{ fontSize: '0.88rem', lineHeight: 1.55 }}>
             <strong id="scope-title">Website Check Scope &amp; Limitations:</strong> AccessWeb runs
-            entirely in your browser, so it audits uploaded <code>.html</code> / <code>.zip</code>{' '}
-            files or pasted HTML (not live <code>https://</code> URLs). Contrast and font-size
-            checks inspect HTML and inline <code>style=&quot;...&quot;</code> attributes—external{' '}
-            <code>.css</code> stylesheets, utility frameworks (e.g. Tailwind), and dynamic
-            React/Vue/SPA JavaScript are not parsed.
+            entirely in your browser and audits <strong>rendered/static HTML</strong> (uploaded{' '}
+            <code>.html</code> / <code>.zip</code> files or pasted HTML), not live{' '}
+            <code>https://</code> URLs.
+            <ul style={{ margin: '6px 0 0', paddingLeft: 18 }}>
+              <li>
+                <strong>No <code>.ts</code> / <code>.mjs</code> / <code>.js</code> / framework source parsing:</strong>{' '}
+                Plain <code>.ts</code>, <code>.mjs</code>, and <code>.js</code> files have no DOM,
+                and component files (<code>.tsx</code>, <code>.jsx</code>, <code>.vue</code>,{' '}
+                <code>.svelte</code>) use dynamic syntax that a static HTML parser cannot evaluate.
+                For React/Vite/Next/Astro sites, upload your built <code>dist/*.html</code> or paste
+                rendered HTML from <em>View Page Source</em> / DevTools.
+              </li>
+              <li>
+                <strong>Inline styles &amp; HTML only:</strong> Contrast and font-size checks inspect
+                HTML elements and inline <code>style=&quot;...&quot;</code> attributes—external{' '}
+                <code>.css</code> stylesheets, Tailwind classes, and live JS widget behavior (e.g.
+                dropdowns/modals) are not evaluated. For live-site CSS &amp; JS testing, pair
+                AccessWeb with browser tools like <strong>axe DevTools</strong> or{' '}
+                <strong>Lighthouse</strong>.
+              </li>
+              <li>
+                <strong>Best suited for:</strong> Static HTML pages, CMS body snippets, small
+                business/nonprofit landing pages, web PDFs, and lecture/marketing videos (captions
+                &amp; transcripts).
+              </li>
+            </ul>
           </div>
         </div>
       </section>

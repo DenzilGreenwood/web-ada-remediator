@@ -257,9 +257,16 @@ export function ImportView({ onCourseLoaded, onOpenVideoStudio }: ImportViewProp
               <em>View Page Source</em>.
             </li>
             <li>
+              <strong>No <code>.ts</code> / <code>.mjs</code> / <code>.js</code> / framework files:</strong>{' '}
+              <code>.ts</code>, <code>.mjs</code>, <code>.js</code>, <code>.tsx</code>,{' '}
+              <code>.jsx</code>, <code>.vue</code>, and <code>.svelte</code> files are not parsed
+              directly. For modern framework sites, upload built <code>dist/*.html</code> files or
+              paste rendered HTML from <em>View Page Source</em> / DevTools.
+            </li>
+            <li>
               <strong>Inline styles &amp; HTML only:</strong> Contrast and font-size checks inspect
               HTML elements and inline <code>style=&quot;...&quot;</code> attributes; external{' '}
-              <code>.css</code> stylesheets, Tailwind classes, and React/Vue/SPA JavaScript are not
+              <code>.css</code> stylesheets, Tailwind classes, and interactive JS widgets are not
               parsed.
             </li>
           </ul>

@@ -7,8 +7,10 @@ AccessWeb is a **100% client-side** (zero backend server) web application that a
 ---
 
 ## Scope & Limitations (Static HTML)
-- **No live URL crawling:** Browser CORS prevents fetching arbitrary `https://` websites directly. Upload `.html` / `.htm` files, a `.zip` site bundle, or paste HTML from your editor or *View Page Source*.
-- **Inline styles & HTML only:** Color contrast and font-size checks inspect HTML elements and inline `style="..."` attributes. External `.css` stylesheets, utility classes (e.g. Tailwind), and dynamic React/Vue/SPA JavaScript are not parsed.
+- **No live URL crawling:** Browser CORS prevents fetching arbitrary `https://` websites directly. Upload `.html` / `.htm` files, a `.zip` site bundle, or paste rendered HTML from your editor or *View Page Source*.
+- **No `.ts` / `.mjs` / `.js` / framework source parsing:** Plain `.ts`, `.mjs`, and `.js` files have no DOM to audit, and component files (`.tsx`, `.jsx`, `.vue`, `.svelte`) use dynamic framework syntax (`className={...}`, loops, props) that `DOMParser` cannot evaluate on its own. For React/Vite/Next/Astro sites, upload built `dist/*.html` output or paste rendered HTML from DevTools.
+- **Inline styles & HTML only:** Color contrast and font-size checks inspect HTML elements and inline `style="..."` attributes. External `.css` stylesheets, utility classes (e.g. Tailwind), and interactive JS widget states (modals, dropdowns) are not evaluated—pair AccessWeb with browser tools like **axe DevTools** or **Lighthouse** for live-site CSS/JS auditing.
+- **Best fit:** Static HTML sites, CMS body snippets, small business/nonprofit landing pages, web PDFs, and web videos (`.mp4`/`.webm` captions & transcripts).
 
 ---
 
